@@ -1,0 +1,29 @@
+﻿# Datos de la empresa y copias de seguridad
+*.afco
+*.afrp
+datos/
+Backup*/
+copias/
+
+# Servidor de licencias y credenciales (no pertenece a este repositorio)
+licencias/
+worker/
+.wrangler/
+.dev.vars
+*.env
+*_secret*
+*.key
+*.pem
+*.p12
+*.pk8
+
+# Binarios y entornos de trabajo
+node_modules/
+stage/
+electron-*/
+build-afmsystem/
+android-mobile/app/build/
+dist/
+out/*.exe
+out/*.apk
+*.log
